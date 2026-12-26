@@ -57,13 +57,13 @@ pipeline {
         stage('Push Docker Image'){
             steps{
                 script {
-                    withDockerRegistry(credentialsId: 'docker-credentials', url: 'https://app.docker.com/accounts/tanmxy88/') 
-
-                }{
+                    withDockerRegistry(credentialsId: 'docker-credentials', url: '') 
+                {
                     sh "docker push ${dockerImage}"
                 }
-            }
-        } 
+			}
+        }
+    } 
         
         stage("Pull Docker Image & Run Container") {
             steps{
