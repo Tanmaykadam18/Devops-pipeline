@@ -27,7 +27,7 @@ pipeline {
                                 ${scannerHome}/bin/sonar-scanner \
                                 -Dsonar.projectkey=Devops_Project_1 \
                                 -Dsonar.sources=. \
-                                -Dsonar.host.url=http://54.205.172.175:9000/ \
+                                -Dsonar.host.url=http://13.222.186.121:9000 \
                                 -Dsonar.login=${SonarQubetoken}                           
                                 
                              """
