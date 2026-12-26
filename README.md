@@ -1,4 +1,5 @@
 # DevOps Project 1
+<img width="2688" height="1512" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/5b1e2f73-18e1-47de-9066-c465ec26a944" />
 
 A hands-on project demonstrating CI/CD automation, containerization, and infrastructure scripting.
 
