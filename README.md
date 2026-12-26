@@ -18,4 +18,4 @@ A hands-on project demonstrating CI/CD automation, containerization, and infrast
 - Utilized Linux shell scripting for system automation.
 
 ### Workflow
-GitHub → Jenkins → Docker Build → Docker Hub → Container Deployment.
+GitHub → Jenkins → Docker Build → Docker Hub → Container Deployment
